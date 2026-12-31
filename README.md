@@ -19,3 +19,5 @@ Tento komentár je licencovaný pod **Apache License 2.0** — pozri [LICENSE](L
 ## Ďalšie komentáre
 
 Viac komentárov k slovenskému a českému právu na [github.com/LexaurinTheDog](https://github.com/LexaurinTheDog).
+
+[Judikatúra](judikatura/README.md)

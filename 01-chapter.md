@@ -13,6 +13,19 @@ Ustanovenie § 1 vymedzuje predmet úpravy zákona a súčasne určuje jeho vzť
 
 Odsek 2 zakotvuje subsidiárnu aplikáciu Trestného zákona a Trestného poriadku. Subsidiarita je podmienená dvomi kumulatívnymi podmienkami — po prvé, tento zákon nesmie danú otázku upravovať inak (špeciálna úprava má prednosť), a po druhé, aplikácia všeobecného kódexu nesmie byť vylúčená povahou veci, teda tým, že ide o inštitút konštruovaný výlučne pre fyzické osoby a na právnickú osobu ho nemožno vzťahovať (typicky napríklad tresty spojené s obmedzením osobnej slobody, akými sú trest odňatia slobody alebo domáceho väzenia). Táto konštrukcia znamená, že vykladateľ musí pri každej otázke trestnej zodpovednosti právnickej osoby najprv preskúmať, či ju zákon č. 91/2016 Z. z. rieši sám; ak nie, siaha po Trestnom zákone alebo Trestnom poriadku, avšak vždy s korektívom primeranosti danej povahe právnickej osoby ako subjektu, ktorý nemá vôľu ani vedomie v prirodzenom zmysle slova, ale koná prostredníctvom fyzických osôb v jeho štruktúre.
 
+
+<a name="jud-sk-83bf446c23ef5bbd794b"></a>
+
+**Judikatúra — § 1**
+
+[Ústavný súd Slovenskej republiky · IV. ÚS 401/2024 · 2024-08-27 · ECLI:SK:USSR:2024:4.US.401.2024.1](judikatura/de926a76a4b2d72b7ab4f589.md)
+
+**Relevantné odôvodnenie**
+
+> 23. Ústavný súd v úvode konštatuje, že samotní sťažovatelia vymedzujú svoje postavenie v pozícii osoby podozrivej z trestného činu podľa § 33b ods. 1 Trestného poriadku, čo je vzhľadom na sťažnosť podanú aj obchodnou spoločnosťou v súlade s tým, že podozrivým môže byť podľa § 1 ods. 2 zákona č. 91/2016 Z. z. o trestnej zodpovednosti právnických osôb a o zmene a doplnení niektorých zákonov v znení neskorších predpisov aj právnická osoba (použitie Trestného poriadku na trestné konanie proti právnickej osobe).
+
+**Význam pre ustanovenie** — Pri posudzovaní sťažnosti podanej aj obchodnou spoločnosťou ústavný súd poukázal na to, že podľa § 1 ods. 2 môže byť podozrivou aj právnická osoba.
+
 ### § 2
 
 **Doslovné znenie:**
